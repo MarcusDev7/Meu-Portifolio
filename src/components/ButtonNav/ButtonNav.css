@@ -1,0 +1,29 @@
+.nav-fixed {
+  position: relative;         
+  top: 0;
+  left: 0;
+  width: 100%;             
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  padding: 1rem 7rem;
+  background: rgb(26, 23, 23); 
+  backdrop-filter: blur(6px);     
+  z-index: 1000;
+  right: 150px;
+}
+
+.btn-nav {
+  background: none;        
+  border: none;            
+  color: antiquewhite;
+  font-size: 9px;         
+  cursor: pointer;        
+  transition: color 0.3s; 
+  
+}
+
+.btn-nav:hover {
+  color: antiquewhite;      
+  text-shadow: 0 0 5px #ffffff;
+}

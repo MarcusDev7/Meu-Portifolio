@@ -1,0 +1,156 @@
+
+#page1 {
+  background-color: rgb(7, 7, 7);
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden; 
+}
+
+
+#page1 .container {
+  position: relative;
+  z-index: 1; 
+  height: 100%; 
+}
+
+#page2 {
+  background-color: rgb(12, 12, 27);
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden; 
+}
+
+#page3 {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden; 
+}
+
+#page4 {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden; 
+}
+
+#page5 {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden; 
+}
+
+.me{
+  width: 500px;
+  transition: transform 0.8s ease-in-out;
+}
+
+.me:hover {
+  transform: scale(1.05); 
+  cursor: pointer;
+}
+
+
+.hello {
+  position: absolute;
+  top: 25%;
+  left: 735px;
+  transform: translate(-50%, -50%); 
+  color: antiquewhite;
+  font-size: 50px;
+  z-index: 2;
+  cursor: pointer;
+  transition: color 1.8s; 
+}
+
+.hello:hover{
+   color: antiquewhite;      
+  text-shadow: 0 0 5px #ffffff;
+}
+
+.p {
+  position: absolute;
+  top: 33%;
+  left: 538px;
+  color: antiquewhite;
+  font-size: 9px;
+  z-index: 2;
+  cursor: pointer;
+  margin-bottom: 1px;
+  transition: transform 0.3s ease;
+}
+
+.p:hover{
+  transform: scale(1.02);
+}
+
+.hello3 {
+  position: absolute;
+  top: 50%;
+  left: 535px;
+  color: antiquewhite;
+  font-size: 40px;
+  z-index: 2;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.hello3:hover{
+  transform: scale(1.02);
+}
+
+.reactAnimation{
+  position: absolute;
+  width: 150px;
+  top: 400px;
+  right: 450px;
+  cursor: pointer;
+  z-index: 999;
+}
+
+.tsAnimation{
+  position: absolute;
+  width: 220px;
+  top: 360px;
+  right: 60px;
+  z-index: 999;
+  cursor: pointer;
+}
+
+.cssAnimation{
+  position: absolute;
+  width: 200px;
+  top: 345px;
+  right: 250px;
+  z-index: 999;
+  cursor: pointer;
+}
+
+.officeAnimation{
+  position: absolute;
+  width: 200px;
+  top: 100px;
+  right: 1px;
+  z-index: 999;
+  cursor: pointer;
+}
+
+.dev{
+    position: absolute;
+  top: 21px;
+  left: 100px;
+  transform: translate(-50%, -50%); 
+  color: antiquewhite;
+  font-size: 9px;
+  z-index: 1000;
+  cursor: pointer;
+  transition: color 1.8s; 
+}
+
+.dev:hover{
+   color: antiquewhite;      
+  text-shadow: 0 0 5px #ffffff;
+}
