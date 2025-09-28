@@ -1,4 +1,4 @@
-import "./app.css";
+import "./App.css";
 import { ButtonNav } from "./components/ButtonNav/ButtonNav";
 import { useState } from "react";
 import Lottie from "lottie-react";
