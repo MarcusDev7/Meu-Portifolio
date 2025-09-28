@@ -5,7 +5,7 @@ import Lottie from "lottie-react";
 import circleAnimation from "./animations/circle.json";
 import cellAnimation from "./animations/cell.json";
 import { FaWhatsapp, FaGithub, FaLinkedin } from "react-icons/fa";
-import { SiSharp, SiHtml5, SiCss3, SiNodedotjs, SiReact, SiTypescript, SiDotnet, SiJavascript, SiOpenjdk } from "react-icons/si";
+import { SiSharp, SiHtml5, SiCss3, SiNodedotjs, SiReact, SiTypescript, SiJavascript} from "react-icons/si";
 import { FaJava } from "react-icons/fa"
 
 function App() {
