@@ -17,7 +17,7 @@
   background: none;        
   border: none;            
   color: antiquewhite;
-  font-size: 9px;         
+  font-size: 11px;         
   cursor: pointer;        
   transition: color 0.3s; 
   
@@ -26,4 +26,11 @@
 .btn-nav:hover {
   color: antiquewhite;      
   text-shadow: 0 0 5px #ffffff;
+}
+
+@media (max-width: 768px) {
+  .nav-fixed{
+    display: none;
+  }
+
 }
