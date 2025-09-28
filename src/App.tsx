@@ -57,7 +57,7 @@ function App() {
           </nav>
           <h1 className="dev2">MARCUS VINICIUS</h1>
           <div className="content-wrapper">
-            <img className="side-image" src="public/me.jpg" alt="" />
+            <img className="side-image" src="/me.jpg" alt="" />
             <div className="right-itens">
               <h1 className="hello">Olá, Recrutador!</h1>
               <div className="p-container">
@@ -151,7 +151,7 @@ function App() {
         <div className="page3-wrapper">
           <div className="profile-container">
             <div className="animation-wrapper">
-              <img className="me2" src="public/me2.jpg" alt="" />
+              <img className="me2" src="/me2.jpg" alt="" />
               <Lottie animationData={circleAnimation} loop={true} className="circleAnimation" />
             </div>
             <div className="text-container">
